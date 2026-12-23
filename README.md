@@ -37,7 +37,31 @@ npm run type-check
 npm run build
 ```
 
-There is no test suite. The `dev:admin`, `build:admin`, and `db:*` scripts in `package.json` `cd` into a sibling `../CSUtilitiesAdmin` project that is not part of this repository; they will fail unless you have that project checked out next to this one.
+There is no test suite.
+
+### Optional admin and database work
+
+The public site reads its bundled data and runs without a database. The admin
+commands forward to a separate `CSUtilitiesAdmin` checkout. Put that checkout
+next to this one and follow its setup instructions to install dependencies
+and configure a local PostgreSQL database before using these commands.
+
+Run the following from the CSUtilities repository root:
+
+| Command | What it runs in `../CSUtilitiesAdmin` |
+| --- | --- |
+| `npm run dev:admin` | Start the admin development server |
+| `npm run build:admin` | Build the admin app |
+| `npm run db:generate` | Generate the Prisma Client |
+| `npm run db:migrate` | Run the admin project's database migration command |
+| `npm run db:seed` | Run the admin project's seed command |
+| `npm run db:studio` | Open Prisma Studio |
+
+`npm run dev:all` starts the public site and the admin development servers
+together. This repository keeps a [Prisma schema](prisma/schema.prisma) and an
+[example seed script](prisma/seed.ts) for the admin data model. The seed script
+shows how sample practice problems, universities, and companies are written
+with Prisma. The `db:seed` wrapper runs the sibling checkout's script.
 
 ## How it works
 
