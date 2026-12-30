@@ -32,14 +32,14 @@ export const defaultMetadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://csutilities.com'),
+  metadataBase: new URL('https://csutilities.aprameyakannan.com'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://csutilities.com',
+    url: 'https://csutilities.aprameyakannan.com',
     siteName: 'CSUtilities',
     title: 'CSUtilities - Computer Science Learning Platform',
     description: 'Master Data Structures & Algorithms with curated LeetCode problems. Explore top Computer Science universities and tech company rankings.',
@@ -214,7 +214,7 @@ export const getDSAStructuredData = () => ({
   "provider": {
     "@type": "Organization",
     "name": "CSUtilities",
-    "url": "https://csutilities.com"
+    "url": "https://csutilities.aprameyakannan.com"
   }
 });
 
