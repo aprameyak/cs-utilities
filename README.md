@@ -10,7 +10,7 @@ A single-page reference site for computer science students: LeetCode problems ta
 - Jobs and Hackathons tabs with search and filters over example listings.
 - Support tab linking to email, GitHub Issues, and GitHub Discussions.
 
-All data is static and ships with the app. The problem set is small (20 problems in `src/data/mockData.ts`), and the job and hackathon listings are hardcoded examples inside their components, not a live feed.
+All data is static and ships with the app. The 25 practice problems live in `src/data/mockData.ts`, and the job and hackathon listings are hardcoded examples inside their components, not a live feed.
 
 ## Tech stack
 
@@ -28,16 +28,6 @@ npm run dev
 ```
 
 Open http://localhost:3000.
-
-Checks:
-
-```bash
-npm run lint
-npm run type-check
-npm run build
-```
-
-There is no test suite.
 
 ### Development checks
 
