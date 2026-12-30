@@ -160,6 +160,46 @@ export const mockProblems: LeetCodeProblem[] = [
     companies: ["Amazon", "Meta", "Microsoft", "Apple"],
     url: "https://leetcode.com/problems/product-of-array-except-self/",
     topics: ["Array", "Prefix Sum"]
+  },
+  {
+    id: 704,
+    name: "Binary Search",
+    difficulty: "Easy",
+    companies: [],
+    url: "https://leetcode.com/problems/binary-search/",
+    topics: ["Array", "Binary Search"]
+  },
+  {
+    id: 217,
+    name: "Contains Duplicate",
+    difficulty: "Easy",
+    companies: [],
+    url: "https://leetcode.com/problems/contains-duplicate/",
+    topics: ["Array", "Hash Table", "Sorting"]
+  },
+  {
+    id: 2000,
+    name: "Reverse Prefix of Word",
+    difficulty: "Easy",
+    companies: [],
+    url: "https://leetcode.com/problems/reverse-prefix-of-word/",
+    topics: ["Two Pointers", "String"]
+  },
+  {
+    id: 15,
+    name: "3Sum",
+    difficulty: "Medium",
+    companies: [],
+    url: "https://leetcode.com/problems/3sum/",
+    topics: ["Array", "Two Pointers", "Sorting"]
+  },
+  {
+    id: 56,
+    name: "Merge Intervals",
+    difficulty: "Medium",
+    companies: [],
+    url: "https://leetcode.com/problems/merge-intervals/",
+    topics: ["Array", "Sorting"]
   }
 ];
 

@@ -39,6 +39,12 @@ npm run build
 
 There is no test suite.
 
+### Development checks
+
+Use Node 20 to match CI and run `npm ci` at the repository root. Run `npm test` for utility tests, `npm run lint` for ESLint, `npm run type-check` for TypeScript, and `npm run build` for a production build.
+
+If installs fail after switching Node versions, confirm `node --version` and rerun `npm ci`. For build failures, check the first error and your local environment settings before changing dependencies.
+
 ### Optional admin and database work
 
 The public site reads its bundled data and runs without a database. The admin
