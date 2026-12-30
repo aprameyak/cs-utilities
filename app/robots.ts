@@ -5,8 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/api/', '/admin/', '/_next/'],
+      disallow: ['/api/', '/admin/'],
     },
-    sitemap: 'https://csutilities.com/sitemap.xml',
+    sitemap: 'https://csutilities.aprameyakannan.com/sitemap.xml',
   }
 }
